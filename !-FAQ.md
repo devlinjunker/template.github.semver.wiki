@@ -8,4 +8,4 @@ You can clone this repository and then use it as a template for your projects. F
 
 ### What Programming Language do I need to use?
 
-You can use any programming language! This project is meant to be language agnostic, however I do recommend you look into Shell Scripting and Github Actions in order to understand how the script files work in this template.
+You can use any programming language! This project is meant to be language agnostic, however I do recommend you look into [Shell Scripting](https://www.shellscript.sh/) and [Github Actions](https://docs.github.com/actions/getting-started-with-github-actions) in order to understand how the script files work in this template.
