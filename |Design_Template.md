@@ -1,4 +1,4 @@
-TODO: Create Design Template
+TODO: Create Design Template. See [#7](https://github.com/devlinjunker/template.github/pull/7)
 
 
 ## How to Use:
