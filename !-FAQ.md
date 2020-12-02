@@ -14,4 +14,4 @@ Once you have the project initialized, follow the [Quick Setup and Run Instructi
 
 ### What Programming Language do I need to use?
 
-You can use any programming language! This project is meant to be language agnostic, however I do recommend you look into [Shell Scripting](https://www.shellscript.sh/) and [Github Actions](https://docs.github.com/actions/getting-started-with-github-actions) in order to understand how the script files work in this template.
+You can use any programming language! This project is meant to be language agnostic, however I do recommend you look into [Shell Scripting](https://www.shellscript.sh/) and [Github Actions](https://docs.github.com/actions/getting-started-with-github-actions) in order to understand how the [script](https://github.com/devlinjunker/template.github/tree/master/scripts) files work in this template.
