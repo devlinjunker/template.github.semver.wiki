@@ -1,6 +1,6 @@
 ### What is this "Template"?
 
-This is a starting point for any programming project on Github. It contains the documentation files that Github expects for 💯% completion as well as some Git Hooks and Github Actions to enforce a standardized development process.
+This is a starting point for any programming project on Github. It contains the documentation files that Github expects for [💯% completion of their Community Standards](https://github.com/devlinjunker/template.github/community) as well as some Git Hooks and Github Actions to enforce a standardized development process.
 
 ### How to use this project
 
