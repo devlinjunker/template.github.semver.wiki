@@ -6,7 +6,7 @@ Please Review the [FAQ](!%20FAQ) if you have any questions, or submit an [issue]
 
 **NOTES** 
 
-- Avoid `\ / : * ? " < > |` characters as they can break some OS File System conventions from [here](https://docs.github.com/en/free-pro-team@latest/github/building-a-strong-community/adding-or-editing-wiki-pages#about-wiki-filenames)
+- Avoid `\ / : * ? " < > |` characters as they can break some OS File System conventions (from [here](https://docs.github.com/en/free-pro-team@latest/github/building-a-strong-community/adding-or-editing-wiki-pages#about-wiki-filenames))
 - We can create pages that do not show up if they start with `_`, these could then be linked to from other pages to create "sub-pages"
 - Pages with titles starting with `!` appear before `Home` page in Wiki
 - Page titles with `.`, `(`, `'`  appear after Home but before all other pages (or `:`, but breaks conventions)
