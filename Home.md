@@ -1,8 +1,8 @@
 Welcome to the template.github wiki! 
 
-This should be used as a reference for how you can organize your Github Repo wiki after using this template for your project. The pages in this wiki will also contain notes about tools and techniques that should be considered for your projects that use this template.
+This should be used as a reference for how you can organize your Github Repo wiki after using this template for your project. The pages in this wiki will also contain notes about tools and techniques that should be considered for your projects.
 
-Please Review the [FAQ](!%20FAQ) if you have any questions, or submit an [issue](../issues)
+Please review the [FAQ](!%20FAQ) if you have any questions, or submit an [issue](../issues)
 
 **NOTES** 
 
