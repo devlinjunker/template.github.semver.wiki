@@ -5,7 +5,7 @@ TODO: Create Design Template. See [#7](https://github.com/devlinjunker/template.
 1. Copy Design Template Wiki Page
 2. Rename copied page to match style: `~ Design@<NEXT_SEMVER>_<NAME>`
    - Initial design could be named `~ Design@0.1.0_Initial`
-   - Architecture doc could be named `~ Design@0.1.0_Architecture`
+   - Any Design Documents you want at to be listed first should use a `.` (e.g. Architecture doc could be named `~ Design.Architecture`)
 3. Fill out Design sections and requirements before programming
 
 **NOTE:** You can replace `~` in name with `_` to hide the pages from "Page List" on the right. You will then need to add a link to each Design page you create in a Table of Contents at the top of this page
