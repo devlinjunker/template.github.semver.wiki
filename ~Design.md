@@ -1,1 +1,1 @@
-All design pages should follow pattern: `~Design-<name>`
+All design pages should follow pattern: `~Design__<name>`
