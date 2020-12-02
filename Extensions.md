@@ -1,0 +1,3 @@
+- From: https://github.com/collections/github-browser-extensions
+- Look into:
+  - https://www.octotree.io/
