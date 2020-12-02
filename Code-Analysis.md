@@ -2,6 +2,8 @@
 # Overview
 Code Analysis is the process of debugging and catching errors by examining the source code of an application. Aside from tests and code reviews, it is one of the most useful tools for catching errors before/as you deploy. 
 
+The [Core Infrastructure Initiative Criteria](https://bestpractices.coreinfrastructure.org/en/criteria/0) require you implement at least Static Code Analysis tools and recommends Dynamic Code Analysis
+
 ## Static
 Static code analysis examines the source code before the application is running. This checks if the code passes defined rules or has any commonly recognized patterns that typically result in errors. These can common provide "coverage reports" that can be used to measure any changes caused by the changes
 
