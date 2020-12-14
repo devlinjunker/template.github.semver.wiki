@@ -22,7 +22,7 @@ If this is a larger feature (> 1 week of real time) or you think it will be usef
           o--o`branch-1-HEAD`                                              o--o                                                            o--o
 ```
 
-**Note:** After you create the PR, any new changes that are unrelated to the code changes in the PR should be in a new branch (`branch-2`) that starts at the end of `branch-2`. 
+**Note:** After you create the PR, any new changes that are unrelated to the code changes in the PR should be in a new branch (`branch-2`) that starts at the end of `branch-1`. 
 
 ```
  --o--o--o`develop-HEAD`                                           --o--o--o`develop-HEAD`                                            --o--o--o`develop-HEAD`
