@@ -1,3 +1,5 @@
+## Branching
+
 I'm going to talk about my own strategy in this document, this way my projects will _hopefully_ all use the same-ish workflow. Feel free to use/modify/change this for your project.
 
 It is good practice to create a Git commit on the current branch at the end of each night that you are coding. If you forget, the next best practice is to create a commit of the old changes as the first thing whenever you begin to code on the project again. This way you can easily revert or stash and be back to the beginning of your current coding session.
@@ -33,3 +35,17 @@ If this is a larger feature (> 1 week of real time) or you think it will be usef
               \                                                                \                                                               \    /
                o`branch-2-HEAD`                                                 o--o`branch-2-HEAD`                                             o--o
 ```
+
+
+## Code Reviews
+
+Code Reviews are an important part of the software development process. They help to maintain quality and inform other developers of changes to the code. Make sure Pull Request descriptions are completely filled out, include thoughts, links, issues you faced or any other details relevant to the changes.
+
+**Tips:**
+
+ - Make sure to ask any questions you can come up with to ensure you understand what the changes are doing. 
+ - Review the logic of the code to be sure that it is doing what the author says it should
+ - Try to think of any edge cases they may have missed.
+ - Ensure formatting and style guide is followed
+ - [5 antipractices of Code Reviews](https://blogs.oracle.com/javamagazine/five-code-review-antipatterns)
+
