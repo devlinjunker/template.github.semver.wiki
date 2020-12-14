@@ -1,1 +1,0 @@
-TBD with [#4](https://github.com/devlinjunker/template.github/issues/4)
