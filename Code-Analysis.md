@@ -8,7 +8,9 @@ The [Core Infrastructure Initiative Criteria](https://bestpractices.coreinfrastr
 Static code analysis examines the source code before the application is running. This checks if the code passes defined rules or has any commonly recognized patterns that typically result in errors. These can common provide "coverage reports" that can be used to measure any changes caused by the changes
 
 ### Tools
-List of Static Code Analysis Tools: https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis
+List of Static Code Analysis Tools: 
+- https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis
+- https://github.com/analysis-tools-dev/static-analysis
 - [Github Dependabot](../network/alerts)
 - [Github CodeQL](../security/code-scanning)
 
