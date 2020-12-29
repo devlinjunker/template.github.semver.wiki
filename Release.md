@@ -7,7 +7,7 @@ The rules are designed around a numbering system that follows an `X.Y.Z` pattern
 
 ## How this Template follows Versioning
 
-This template follows [this branching strategy](https://nvie.com/posts/a-successful-git-branching-model/) for the 2 important branches (`develop` and `main`). The `main` branch contains the most recently released stable code, this branch will typically only be updated by `release-*` branches that have been cut off of `develop` and are fully tested to ensure quality.
+This template follows [this branching strategy](https://nvie.com/posts/a-successful-git-branching-model/) for the 2 important branches (`develop` and `main`). The `main` branch contains the most recently released stable code, this branch will typically only be updated by `release-*` branches that have been cut off of `develop` and are fully tested to ensure quality. The template uses [git-mkver](https://idc101.github.io/git-mkver/) to automatically determine the next version number with [conventional commits](https://www.conventionalcommits.org/en/v1.0.0/) when release or patch branches are created.
 
 Once the `release-*` branch has been cut off of `develop`, the version number is updated in the README file (this will be the Major or Minor release number) and a PR will be created into the `main` branch that contains the list of code changes since the last release branch.
 
