@@ -6,9 +6,10 @@ Extensions to make Github more usable (from: https://github.com/collections/gith
   - Bookmarks and File Search Bar when logged in
 
 ## VSCode
-TODO:
+TODO
 
 ## Oh My ZSH
+TODO
 
 ## Ideas
 - Github Chrome Extensions
