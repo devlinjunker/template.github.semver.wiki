@@ -56,7 +56,8 @@ Major releases will need more [manual intervention](https://github.com/devlinjun
 
 ## How do I Patch a Release?
 
-Patching is a more manual process. The Automated `patch-cut` action will create a `patch-*` branch off of the most recent `main` commit. 
+Patching is a more manual process. The Automated `patch-cut` action will create a `patch-*` branch off of the most recent `main` commit to update the most recent release.
 
 After the developer has checked out the `patch-*` branch and committed their fix, the developer will need to manually create a PR into the main branch. Once the `patch-*` PR is manually merged (without squashing), the Automated GitHub Actions should take over to Tag and Create a GitHub release with release notes that contain the commit messages from the patch branch.
 
+Updating a previous release is a [fully manual process](https://github.com/devlinjunker/template.github.semver/wiki/Release#patch-older-release)
