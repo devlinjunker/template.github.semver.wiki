@@ -1,22 +1,13 @@
-TODO: Fill out notes about Testing
+Testing is an important component of the Core Infrastructure Initiative ranking. The two required components for a `passing` rank are:
+1. Automated Test Suite
+2. Test Policy
 
-- Core Infrastructure Initiative
-  - Automated Test Suite
-  - Test Policy
-
-## Unit Tests
-
-```
-it(
-  'should be formatted like this',
-  () => {
-    // test stuff here
-  }
-);
-```
-
-## Automated Tests
-
-## E2E Tests?
-
-## Test First Development?
+## Other Ideas
+- Test First Development?
+- Types:
+  - unit tests
+  - integration tess
+  - e2e tests
+  - automation tests
+  - contract tests
+  - mutation tests
