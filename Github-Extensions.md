@@ -1,4 +1,4 @@
-Extensions to make Github more friendly and usable (from: https://github.com/collections/github-browser-extensions)
+Extensions to make Github more usable (from: https://github.com/collections/github-browser-extensions)
 
 ## Octotree ([Homepage](https://www.octotree.io/))
   - File Tree in Repo
