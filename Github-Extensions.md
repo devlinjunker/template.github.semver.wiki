@@ -1,6 +1,9 @@
-Extensions to make Github more friendly and usable.
+Extensions to make Github more friendly and usable (from: https://github.com/collections/github-browser-extensions)
 
-From: https://github.com/collections/github-browser-extensions
-
-- Look into:
+## OctoTree
   - https://www.octotree.io/
+
+## Ideas
+- [ ] Hide PR Merge section
+- [ ] Project Dashboard Extension 
+- [ ] All Github Dashboard Extension
