@@ -34,7 +34,7 @@ You can use any programming language! This project is meant to be language agnos
 
 The Git Hooks are script files that will be run on your local development machine. See the detailed instructions [here](). You will need to navigate to the `.git/hooks` directory in your local repository and create symbolic links to each hook script file with: 
 ```
-ln -s ../../scripts/hooks/<HOOK_NAME>.sh <HOOK_NAME
+ln -s ../../scripts/hooks/<HOOK_NAME>.sh <HOOK_NAME>
 ```
 
 ## How do I use the GitHub Actions?
