@@ -28,7 +28,7 @@ Once you have the project initialized, follow the [Quick Setup and Run Instructi
 
 ## What Programming Language do I need to use?
 
-You can use any programming language! This project is meant to be language agnostic, however I do recommend you look into [Shell Scripting](https://www.shellscript.sh/) and [Github Actions](https://docs.github.com/actions/getting-started-with-github-actions) in order to understand how the [script](https://github.com/devlinjunker/template.github/tree/master/scripts) files work in this template.
+You can use any programming language! This project is meant to be language agnostic, however I do recommend you look into [Shell Scripting](https://www.shellscript.sh/)(`hooks/`) and [Github Actions](https://docs.github.com/actions/getting-started-with-github-actions)(`workflows/`) in order to understand how the [script](https://github.com/devlinjunker/template.github/tree/master/scripts) files work in this template.
 
 ## How do I use the Git Hooks?
 
@@ -44,7 +44,7 @@ The Fully Automated Actions should run when specific events occur such as PR cre
 
 ## How do I create a Release?
 
-Minor releases should be created by the release-cut Github Action automatically once a feature/ or feat/ branch has been merged automatically by Bulldozer (should be squash and merged with feature:* or feat:*` commit message).
+Minor releases should be created by the release-cut Github Action automatically once a feature/ or feat/ branch has been merged automatically by Bulldozer (should be squash and merged with `feature:*` or `feat:*` commit message).
 
 To create the release:
 
