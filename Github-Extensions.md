@@ -1,6 +1,6 @@
 Extensions to make Github more friendly and usable (from: https://github.com/collections/github-browser-extensions)
 
-## OctoTree
+## Octotree
   - https://www.octotree.io/
   - File Tree in Repo
   - Pull Request File Tree
