@@ -1,3 +1,5 @@
+Some tools I think every developer should check out:
+
 ## VSCode ([Homepage](https://code.visualstudio.com/))
 Features that are worth it:
   - File name search (`cmd + p` on OSX)
