@@ -1,4 +1,4 @@
-Testing is an important component of the Core Infrastructure Initiative ranking. The two required components for a `passing` rank are:
+Testing is an important component of the [Core Infrastructure Initiative ranking](https://bestpractices.coreinfrastructure.org/en/criteria/0#0.test). The two required components for a `passing` rank are:
 1. Automated Test Suite
 2. Test Policy
 
