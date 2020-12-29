@@ -1,18 +1,25 @@
-Extensions to make Github more usable (from: https://github.com/collections/github-browser-extensions
+## VSCode ([Homepage](https://code.visualstudio.com/))
+Features that are worth it:
+  - File name search (`cmd + p` on OSX)
+  - Split Panes
+  - Git Conflict Resolution
+  - Lots of Extensions
+
+## Oh My ZSH ([Homepage](https://ohmyz.sh/))
+Features that are worth it:
+  - Git Completion
+  - Themes that display useful information in the prompts
 
 ## Octotree ([Homepage](https://www.octotree.io/))
+Features that are worth it:
   - File Tree in Repo
   - Pull Request File Tree
   - Bookmarks and File Search Bar when logged in
 
-## VSCode
-TODO
 
-## Oh My ZSH
-TODO
-
-## Ideas
+## Other Ideas
 - Github Chrome Extensions
   - [ ] Hide PR Merge section
   - [ ] Project Dashboard Extension 
   - [ ] All Github Dashboard Extension
+- Extensions to make Github more usable: https://github.com/collections/github-browser-extensions
