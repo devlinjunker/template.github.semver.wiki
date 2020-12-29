@@ -1,7 +1,6 @@
 Extensions to make Github more friendly and usable (from: https://github.com/collections/github-browser-extensions)
 
-## Octotree
-  - https://www.octotree.io/
+## Octotree ([Homepage](https://www.octotree.io/))
   - File Tree in Repo
   - Pull Request File Tree
   - Bookmarks and File Search Bar when logged in
