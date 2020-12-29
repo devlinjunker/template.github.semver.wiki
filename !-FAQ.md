@@ -2,7 +2,7 @@
 
 This is a starting point for programming projects that use Semantic Versioning. 
 
-It contains [template documentation files](https://github.com/devlinjunker/template.github.docs) for starting a project and Git Hooks + Github Action scripts and Github Apps that enforce a standardized development process with Semantic Versioning.
+It contains [template documentation files](https://github.com/devlinjunker/template.github.docs) for starting the project with Git Hooks and Github Action scripts plus Github Apps that enforce a standardized development process with Semantic Versioning.
 
 ### What is Semantic Versioning?
 
