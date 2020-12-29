@@ -2,12 +2,12 @@ Testing is an important component of the Core Infrastructure Initiative ranking.
 1. Automated Test Suite
 2. Test Policy
 
-## Other Ideas
-- Test First Development?
-- Types:
+## Ideas
+- Types to consider for your project:
   - unit tests
   - integration tess
   - e2e tests
   - automation tests
   - contract tests
   - mutation tests
+- Test First Development?
