@@ -52,7 +52,7 @@ To create the release:
 If there are errors in creating the release branch, you likely have not merged any new feature branches since the last release.
 
 ### Cut Major Release
-To cut a Major release, the repo administrator will need to be a little more involved. They will need to SQUASH and merge a PR into `develop` manually and include the commit message footer: `BREAKING CHANGES`. This should then cause the `Release-Cut` Action to create a Major release once it is triggered (same process as above).
+To cut a Major release, the repo administrator will need to be a little more involved. They will need to SQUASH and merge a PR into `develop` manually and include the commit message footer: `BREAKING CHANGE`. This should then cause the `Release-Cut` Action to create a Major release once it is triggered (same process as above).
 
 ### Patch `main` (newest release)
 Patching is a little more involved. If you notice a bug that needs to be patched on the most recent release, this will be the easiest as it is partially automated. The `Patch-Cut` GitHub Action will automatically create the `patch-*` branch off of `main` and update the README for the patch.
