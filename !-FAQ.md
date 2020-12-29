@@ -44,8 +44,19 @@ The Fully Automated Actions should run when specific events occur such as PR cre
 
 ## How do I create a Release?
 
-TBD
+Minor releases should be created by the release-cut Github Action automatically once a feature/ or feat/ branch has been merged automatically by Bulldozer (should be squash and merged with feature:* or feat:*` commit message).
+
+To create the release:
+
+1. Navigate to the `Actions tab
+2. Select the release-cut Action
+3. Press the Run Workflow Button and ensure develop is selected then press Run
+
+Major releases will need more [manual intervention](https://github.com/devlinjunker/template.github.semver/wiki/Release#cut-major-release) by the repository administrator
 
 ## How do I Patch a Release?
 
-TBD
+Patching is a more manual process. The Automated `patch-cut` action will create a `patch-*` branch off of the most recent `main` commit. 
+
+After the developer has checked out the `patch-*` branch and committed their fix, the developer will need to manually create a PR into the main branch. Once the `patch-*` PR is manually merged (without squashing), the Automated GitHub Actions should take over to Tag and Create a GitHub release with release notes that contain the commit messages from the patch branch.
+
