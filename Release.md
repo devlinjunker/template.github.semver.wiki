@@ -1,10 +1,11 @@
-TBD after [#4](https://github.com/devlinjunker/template.github/issues/4)
+TODO:
 
 - Overview of Semantic Versioning
-- Github actions
 - How we use Versioning
+- Github Actions
 - Release cutting
   - tagging 
   - changelog/notes?
-- Hotfix cutting
-- things to review
+- Major Release
+- Patches
+- Things to review
