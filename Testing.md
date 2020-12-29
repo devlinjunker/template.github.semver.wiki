@@ -1,5 +1,9 @@
 TODO: Fill out notes about Testing
 
+- Core Infrastructure Initiative
+  - Automated Test Suite
+  - Test Policy
+
 ## Unit Tests
 
 ```
