@@ -15,11 +15,13 @@ The rules are designed around a numbering system that follows an `X.Y.Z` pattern
 See [CONTRIBUTING.md](https://github.com/devlinjunker/template.github.semver/blob/develop/CONTRIBUTING.md) for detailed instructions.
 
 ```
-You can clone this repository and then use it as a template for your project by removing the initial remote and setting your own Github remote. 
+You can clone this repository and then use it as a template for your project by removing the 
+initial remote and setting your own Github remote. 
 
-\- OR - 
+- OR - 
 
-You can fork this repository to your Github Account and then use the `Use Template` feature when creating new repositories on Github. 
+You can fork this repository to your Github Account and then use the `Use Template` feature when 
+creating new repositories on Github. 
 ```
 
 Once you have the project initialized, follow the [Quick Setup and Run Instructions](https://github.com/devlinjunker/template.github#quick-setuprun) in the README to make sure you update all of the pieces for your project. 
