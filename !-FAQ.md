@@ -32,13 +32,18 @@ You can use any programming language! This project is meant to be language agnos
 
 ## How do I use the Git Hooks?
 
-The Git Hooks are script files that will be run on your local development machine. See the detailed instructions [here](). You will need to navigate to the `.git/hooks` directory in your local repository and create symbolic links to each hook script file with `ln -s ../../scripts/hooks/<HOOK_NAME>.sh <HOOK_NAME`
+The Git Hooks are script files that will be run on your local development machine. See the detailed instructions [here](). You will need to navigate to the `.git/hooks` directory in your local repository and create symbolic links to each hook script file with: 
+```
+ln -s ../../scripts/hooks/<HOOK_NAME>.sh <HOOK_NAME
+```
 
 ## How do I use the GitHub Actions?
 
 There are two types of Actions in this template: Semi-Automated and Fully Automated.
 
-The Semi-Automated GitHub Actions will be available in your GitHub repository in the Repository header navigation bar under the `Actions` Tab. You will then need to trigger them automatically by selecting them in the menu panel on the left and then pressing the `Run Workflow` button.
+The Semi-Automated GitHub Actions will be available in your GitHub repository in the Repository header navigation bar under the `Actions` Tab. You will then need to trigger them automatically by:
+1. Selecting the name in the menu panel on the left
+2. Pressing the `Run Workflow` button
 
 The Fully Automated Actions should run when specific events occur such as PR creation or editing, pushing commits to PR branches, PR comments or on merge to `main` branch. 
 
