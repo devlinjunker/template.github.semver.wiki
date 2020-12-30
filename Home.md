@@ -1,4 +1,4 @@
-Welcome to the template.github wiki! 
+Welcome to the template.github.semver wiki! 
 
 This should be used as a reference for how you can organize your Github Repo wiki after using this template for your project. The pages in this wiki will also contain notes about tools and techniques that should be considered for your projects.
 
