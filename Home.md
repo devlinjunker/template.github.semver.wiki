@@ -1,10 +1,14 @@
-Welcome to the template.github.semver wiki! 
+## Welcome to the template.github.semver project! 
 
-This should be used as a reference for how you can organize your Github Repo wiki after using this template for your project. The pages in this wiki will also contain notes about tools and techniques that should be considered for your projects.
+The Semantic Versioning Project is a template and reference for projects that want to automate Semantic Versioning in their release workflow. 
 
-Please review the [FAQ](!%20FAQ) if you have any questions, or submit an [issue](../issues)
+These Wiki Pages can be used as a reference for how you can organize your Github Repo wiki for projects that use this template. The pages in this wiki will also contain notes about tools and techniques that should be considered for your projects.
 
-**NOTES** 
+**Please review the [FAQ](!%20FAQ) if you have any questions, or submit an [issue](../issues)**
+
+-----
+
+#### Wiki Naming Convention Notes
 
 - Avoid `\ / : * ? " < > |` characters as they can break some OS File System conventions (from [here](https://docs.github.com/en/free-pro-team@latest/github/building-a-strong-community/adding-or-editing-wiki-pages#about-wiki-filenames))
 - We can create pages that do not show up if they start with `_`, these could then be linked to from other pages to create "sub-pages"
