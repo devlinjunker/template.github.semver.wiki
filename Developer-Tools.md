@@ -17,7 +17,7 @@ Terminal Framework for ZSH Configuration
   - Themes that display useful information in the prompts
 
 ## Octotree ([Homepage](https://www.octotree.io/))
-Browser Extension to improve GitHub experience
+Browser Extension to improve GitHub experience **(Pro)**
 
 **Features that are worth it:**
   - File Tree in Repo
@@ -26,6 +26,7 @@ Browser Extension to improve GitHub experience
 
 
 ## Other Ideas
+- [ ] SourceTrail ([Homepage](https://www.sourcetrail.com/#intro)) - for visualizing/exploring source code
 - Github Chrome Extensions
   - [ ] Hide PR Merge section
   - [ ] Project Dashboard Extension 
