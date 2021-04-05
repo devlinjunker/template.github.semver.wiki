@@ -55,9 +55,9 @@ If there are errors in creating the release branch, you likely have not merged a
 To cut a Major release, the repo administrator will need to be a little more involved. They will need to SQUASH and merge a PR into `develop` manually and include the commit message footer: `BREAKING CHANGE`. This should then cause the `Release-Cut` Action to create a Major release once it is triggered (same process as above).
 
 ### Patch `main` (newest release)
-Patching is a little more involved. If you notice a bug that needs to be patched on the most recent release, this will be the easiest as it is partially automated. The `Patch-Cut` GitHub Action will automatically create the `patch-*` branch off of `main` and update the README for the patch.
+If you notice a bug that needs to be patched on the most recent release, this will be the easiest to do as there will be the fewest conflicts possible. The `Patch-Cut` GitHub Action will automatically create the `patch-*` branch off of branch you select (must be `main` for newest release) and update the README for the patch. The action will also create the PR for patching the branch automatically.
 
-After the developer has checked out the `patch-*` branch and committed their fix, they will need to manually create a PR into the `main` branch. Once the `patch-*` PR is manually merged (without squashing), the Automated GitHub Actions should take over to Tag and Create a GitHub release with release notes that contain the commit messages from the patch branch.
+Once the `patch-*` PR is manually merged (without squashing), the Automated GitHub Actions should take over to Tag and Create a GitHub release with release notes that contain the commit messages from the patch branch.
 
 ### Patch older release
-This is a fully manual process. The developer will need to checkout the `release-*` branch that they are interested in patching and then create a new `patch-*` branch off of that with the correct version number and manually update the README version themselves. They will also need to manually create the tag and GitHub Release for now.
+Patching an older release uses the same `Patch-Cut` GitHub Action, but you will need to select the `release-*` branch that you want to patch to. The action should create the PR for patching the `release-*` branch automatically after the `patch-*` branch is created. Once the PR has been approved you can merge (without squashing) and the Automated GitHub Actions should take over to Tag and Create a GitHub release with release notes.
